@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(to right, #8b4dc0, #4a00e0);
+           
+        }
+        .login-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .login-container h1 {
+            margin-bottom: 30px;
+        }
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .login-container button {
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(to right, #8b4dc0, #4a00e0);
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .login-container .forgot-password {
+            display: block;
+            margin-top: 10px;
+            color: #888;
+            text-decoration: none;
+            font-size: 12px;
+        }
+        .login-container .social-login {
+            margin-top: 20px;
+        }
+        .login-container .social-login img {
+            width: 40px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    <h1>Login</h1>
+    
+    
+    <input type="text" placeholder="Type your username" required>
+    <input type="password" placeholder="Type your password" required><br>
+    <a href="#" class="forgot-password">Forgot password?</a>
+    <br>
+    <button>LOGIN</button>
+    <div class="social-login"><br>
+        <p>Or Sign Up Using</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"alt="Google">
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <p>Or Sign Up Using</p>
+</div>
+
+</body>
+</html>
